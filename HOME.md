@@ -7,7 +7,7 @@
 Este proyecto lograra resolver estas falencias por medio de 3 niveles de juego los cuales evaluaran su ortografía, y con ello mejoraran sus competencias. 
 
 ***
-> ## AUTORES
+ ## AUTORES
 
 > * Maria Clara Serna Calle 
 > * Sara Isabel Patiño Sánchez

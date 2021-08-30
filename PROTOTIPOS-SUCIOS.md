@@ -22,3 +22,9 @@
 ![](https://user-images.githubusercontent.com/89596874/131360679-dc019654-94dc-4d82-ac15-248583782d04.jpeg)
 ## Diploma
 ![](https://user-images.githubusercontent.com/89596874/131360683-ddf41959-944e-40a8-8627-a21301e11426.jpeg)
+## Mapa de navegación
+![](https://user-images.githubusercontent.com/89596874/131374241-80af45e7-f044-4330-a629-e3ffef7e7084.jpeg)
+## Diagrama de clase
+![](https://user-images.githubusercontent.com/89596874/131374245-e3c7f044-8d61-4eec-91e5-edd66ffdb8f5.jpeg)
+## Diagrama de caso-uso
+![](https://user-images.githubusercontent.com/89596874/131374246-ab94b574-38f4-4e85-baed-3615e3c84cf7.jpeg)

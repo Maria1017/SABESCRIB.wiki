@@ -13,6 +13,12 @@
 ## Créditos
 ![](https://user-images.githubusercontent.com/89596874/131360663-e51d8fe1-40b8-4243-bb0a-5adfa9fda00f.jpeg)
 ## Nivel 1
+![](https://user-images.githubusercontent.com/89596874/131360665-0800adc6-0d53-46fd-9f53-e92062b2e6f3.jpeg)
+![](https://user-images.githubusercontent.com/89596874/131360669-64125e22-8b2a-4243-8b4a-44053377d2ac.jpeg)
+![](https://user-images.githubusercontent.com/89596874/131360675-5e40e0d7-3f4f-4971-8292-1fa4ab186b4f.jpeg)
 ## Nivel 2
+![](https://user-images.githubusercontent.com/89596874/131360676-851faed7-a21a-493c-a831-d02fe49d42ec.jpeg)
 ## Nivel 3
+![](https://user-images.githubusercontent.com/89596874/131360679-dc019654-94dc-4d82-ac15-248583782d04.jpeg)
 ## Diploma
+![](https://user-images.githubusercontent.com/89596874/131360683-ddf41959-944e-40a8-8627-a21301e11426.jpeg)

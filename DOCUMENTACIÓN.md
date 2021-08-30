@@ -7,5 +7,10 @@ El primer nivel consiste en preguntas de selección múltiple, en el cual reforz
   El segundo nivel consiste en un arrastra y pega en el cual deberán unir la palabra con su ilustración correspondiente. 
 El tercer nivel evaluará lo aprendido con un completa frase donde se corrigen y ubican en seis espacios dentro del texto con sus palabras correspondientes. 
 Los tres cuentan con una mascota que será de ayuda para resolver cada nivel.
-
 ***
+> # OBJETIVOS 
+> ## OBJETIVO GENERAL
+> Desarrollar por medio de una aplicación didáctica compuesta por tres niveles de juego que amplíen, refuercen y evalúen los conocimientos ortográficos de los estudiantes de grado sexto de la institución educativa Francisco Antonio Zea. 
+***
+> ## OBJETIVOS ESPECÍFICOS 
+

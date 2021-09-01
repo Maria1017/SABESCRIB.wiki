@@ -1,5 +1,19 @@
 ># PROTOTIPOS
 ***
+## REGISTRO
+![](https://user-images.githubusercontent.com/89596874/131603952-75e7f389-5614-45e7-86c9-8452664658f2.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+
 ## Pantalla de carga
 ![](https://user-images.githubusercontent.com/89596874/131360651-5e8435ef-c930-482d-88b6-b5ccf6eeb4c4.jpeg)
 ## Registro

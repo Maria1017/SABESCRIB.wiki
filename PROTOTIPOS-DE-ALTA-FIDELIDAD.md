@@ -8,9 +8,9 @@
 ![](https://user-images.githubusercontent.com/89596874/133553068-282ffd64-220c-4148-b0d7-9f45a90bf43c.png)
 ## Pantalla de inicio
 ![](https://user-images.githubusercontent.com/89596874/133553073-cb9aad34-149e-4844-af84-653bcc96f3b2.jpg)
-## Instrucciones
-![](https://user-images.githubusercontent.com/89596874/133553076-9c5c7252-5537-4766-9d0f-6d2ca49caec8.jpeg)
 ## Créditos
+![](https://user-images.githubusercontent.com/89596874/133553076-9c5c7252-5537-4766-9d0f-6d2ca49caec8.jpeg)
+## Instrucciones
 ![](https://user-images.githubusercontent.com/89596874/133553062-84f340b3-3fea-4354-86e2-501535415550.png)
 ## Nivel 1
 ![](https://user-images.githubusercontent.com/89596874/133552956-f72db921-a843-4d87-8539-0385d03e21c9.jpg)
